@@ -8,4 +8,4 @@ Mixamo is animation library which is free to use in our project. It only require
  4. Once upload hit next as the default rigging is correct
  5. Select an animation from the options on the left
 
-![Guide on Mixamo](https://i.imgur.com/Eb3rNQx.png)
+[![Guide on Mixamo](https://i.imgur.com/Eb3rNQx.png)](https://i.imgur.com/Eb3rNQx.png)
