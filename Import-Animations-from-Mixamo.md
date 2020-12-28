@@ -1,3 +1,7 @@
+# Introduction
+Mixamo is animation library which is free to use in our project. It only requires we take the fbx files, import them and then export the animations. The assets we use within our project do not perfectly fit within Mixamo but almost do (there are a few settings) and this page will walk you through the process. Mixamo is only for humanoids so do not look for animal based creatures.
+
+# Mixamo Website
 <img align="right" width="100" height="100" src="https://i.imgur.com/Eb3rNQx.png">
 1. Go to this link: [mixamo.com](https://www.mixamo.com/) to visit the site
 2. Use the login information provided to login to this site.
