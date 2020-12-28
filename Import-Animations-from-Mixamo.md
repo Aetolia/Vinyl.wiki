@@ -7,5 +7,8 @@ Mixamo is animation library which is free to use in our project. It only require
  3. If a model is not uploaded, then upload the model contained here within the project: **Assets\Imports\PolygonPrototype\SK_Character_Male_Face_01.fbx**
  4. Once upload hit next as the default rigging is correct
  5. Select an animation from the options on the left
-
+ 6. Ensure the animation is played "In Place" using the options on the right
+ 7. Download the animation
+ 8. In the options the box should look as below:
+[![Download options](https://i.imgur.com/uzxYCyi.png)](https://i.imgur.com/uzxYCyi.png)
 [![Guide on Mixamo](https://i.imgur.com/Eb3rNQx.png)](https://i.imgur.com/Eb3rNQx.png)
