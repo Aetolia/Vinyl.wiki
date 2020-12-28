@@ -34,3 +34,8 @@ Mixamo is animation library which is free to use in our project. It only require
  11. Click Apply
  12. Open the Animator Window with the body you'd like to animate (assuming it has a controller)
  13. Drag the FBX Animation on to the Animator and use as you would normally.
+
+[![How the Animator should look](https://i.imgur.com/AOrH8PR.png)](https://i.imgur.com/AOrH8PR.png)
+
+# Links
+[How to animate a character with Mixamo for Unity - (Tutorial) by #SyntyStudios](https://www.youtube.com/watch?v=9H0aJhKSlEQ&ab_channel=syntystudios)
