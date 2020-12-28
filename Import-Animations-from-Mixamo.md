@@ -11,4 +11,26 @@ Mixamo is animation library which is free to use in our project. It only require
  7. Download the animation
  8. In the options the box should look as below:
 [![Download options](https://i.imgur.com/uzxYCyi.png)](https://i.imgur.com/uzxYCyi.png)
+
 [![Guide on Mixamo](https://i.imgur.com/Eb3rNQx.png)](https://i.imgur.com/Eb3rNQx.png)
+
+# Integration with Unity
+ 1. Take the file and add it to the project within an animation folder, it should be an FBX file.
+ 2. Click on the file and observe the properties. Under Rig -> Animation Type -> Humanoid. Then select apply.
+ 3. Under Configure -> Head -> Jaw. Set it to None.
+ 4. Under Configure -> Left Hand
+   i. Set Little Proximal -> Set it to None.
+   ii. Set Little Intermediate -> Set it to None.
+   iii. Set Little Distal -> Set it to None.
+   iv. Set Middle Proximal -> Set it to Finger_01**_l**
+   v. Set Middle Intermediate -> Set it to Finger_02**_l**
+   vi. Set Middle Distal -> Set it to Finger_03**_l**
+ 5. Repeat step 4 with the right hand however set the fingers to **_r** not **_l**
+ 6. Click Apply then Done
+ 7. Under Animation in the Properties of the FBX
+ 8. Change the clip from maximo.com to whatever name suits the animation
+ 9. Tick "Loop Time" at the top
+ 10. Tick bake into pose under Rotation, Position and Position (XZ).
+ 11. Click Apply
+ 12. Open the Animator Window with the body you'd like to animate (assuming it has a controller)
+ 13. Drag the FBX Animation on to the Animator and use as you would normally.
